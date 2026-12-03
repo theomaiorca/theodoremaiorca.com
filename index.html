@@ -3,108 +3,92 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Theo Maiorca — Electrical Engineering</title>
-  <meta name="description" content="Theo Maiorca — EE student at Cal Poly SLO. Circuits, firmware, and hardware projects.">
+  <meta name="description" content="Electrical engineering projects by Theo Maiorca, a student at Cal Poly San Luis Obispo.">
+  <title>Theo Maiorca | Electrical Engineering</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="portfolio.css">
 </head>
 <body>
-
-  <nav class="nav" id="nav">
-    <div class="nav-inner">
-      <a class="nav-brand" href="/">Theo Maiorca</a>
-      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
-        <span></span><span></span><span></span>
-      </button>
-      <ul class="nav-links" id="navLinks">
-        <li><a href="/">Home</a></li>
-        <li><a href="/projects/">Projects</a></li>
-        <li><a href="/hobbies/">Hobbies</a></li>
-        <li><a href="/contact/">Contact</a></li>
-      </ul>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">THEO MAIORCA<span>.</span></a>
+      <nav aria-label="Main navigation"><a href="#about">About</a><a href="#projects">Projects</a><a href="#hobbies">Hobbies</a><a href="#contact">Contact</a></nav>
     </div>
-  </nav>
+  </header>
 
-  <section class="hero" id="hero">
-    <div class="container">
-      <div class="hero-inner">
-        <div class="hero-text">
-          <p class="hero-eyebrow">Hi, I'm</p>
-          <h1 class="hero-name">Theo Maiorca</h1>
-          <p class="hero-title">Electircal Engineering Student at Cal Poly SLO</p>
-          <p class="hero-bio">Here's a little bit about me!</p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="/projects/">View Projects</a>
-            <a class="btn btn-outline" href="/assets/resume.pdf" target="_blank" rel="noopener">Download Resume</a>
-          </div>
-          <div class="hero-social">
-            <a href="https://www.linkedin.com/in/theomaiorca" target="_blank" rel="noopener" aria-label="LinkedIn">
-              <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-            </a>
-            <a href="https://github.com/theomaiorca" target="_blank" rel="noopener" aria-label="GitHub">
-              <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
-            </a>
-            <a href="mailto:theo@maiorca.com" aria-label="Email">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="22" height="22"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-            </a>
-          </div>
-        </div>
-        <div class="hero-photo">
-          <img src="assets/images/TheoHeadshotPhoto.JPEG" alt="Theo Maiorca">
+  <main id="top">
+    <section class="intro wrap" aria-labelledby="page-title">
+      <p class="eyebrow"><span class="status-dot"></span> ELECTRICAL ENGINEERING <span class="eyebrow-divider">/</span> CAL POLY SLO</p>
+      <div class="intro-grid">
+        <h1 id="page-title">About me<span>.</span></h1>
+        <p>Electrical engineering student at Cal Poly SLO.</p>
+      </div>
+    </section>
+
+    <section class="about wrap" id="about" aria-labelledby="about-title">
+      <div class="about-copy">
+        <p class="section-label">A LITTLE ABOUT ME</p>
+        <h2 id="about-title">Hi, I'm Theo<span>.</span></h2>
+        <p>I'm an EE major at Cal Poly SLO from Boulder, Colorado. I really enjoy learning, building, and figuring out how stuff works. </p>
+        <p>I like to spend my free time learning and trying new things. Right now, I've been particularly fascintated by digital electonics, as well as machine learning and edge AI. Hopefully, you can get to know me a little better through my projects and hobbies listed down below.</p>
+        <a class="resume-link" href="Theo-Maiorca-EE-Resume%20.pdf" target="_blank" rel="noopener noreferrer">View resume <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="about-photo"><img src="assets/images/TheoHeadshotPhoto.JPEG" alt="Theo Maiorca"></div>
+    </section>
+
+    <div class="wrap projects-heading"><div><p class="section-label">SELECTED WORK</p><h2>Projects<span>.</span></h2></div><p>A collection of cool projects I've enjoyed.</p></div>
+    <div class="wrap intro-bottom"><span>PROJECTS</span><span>01 – 05</span></div>
+    <section class="projects wrap" id="projects" aria-label="Engineering projects">
+      <!-- Intercom project saved for later.
+      <article class="project">
+        <div class="media media-intercom" aria-label="Intercom system media placeholder"><span class="media-index">01 / 06</span><div class="media-symbol" aria-hidden="true"><span class="signal signal-one"></span><span class="signal signal-two"></span><span class="signal signal-three"></span><span class="signal-core"></span></div><span class="media-label">INTERCOM SYSTEM</span></div>
+        <div class="project-content"><div class="project-meta"><span>PERSONAL PROJECT</span><span>Aug 2026 – Present</span></div><h2>Intercom System</h2><p>Using Raspberry Pis to build a Wi-Fi connected intercom system with my roommates for the property we live in, which has 3 adjacent houses. Each individual intercom has a speaker with integrated microphones and includes breadboarded LEDs and buzzers for signaling information. Coded in Python that is run on the Pis.</p><ul class="tags" aria-label="Technologies"><li>Raspberry Pi</li><li>Python</li><li>Networking</li><li>Breadboarding</li></ul></div>
+      </article>
+      -->
+
+      <article class="project">
+        <div class="media project-media"><img src="projects/otter.jpg" alt="32-bit Otter RISC-V CPU project" loading="lazy"></div>
+        <div class="project-content"><div class="project-meta"><span>CAL POLY SLO</span><span>Jan 2026 – Mar 2026</span></div><h2>32 Bit Otter RISC-V CPU</h2><p>Designed and implemented a 32-bit RISC-V processor on a Basys 3 FPGA using Verilog and Vivado, integrating the datapath and control unit to execute RISC-V instructions. Developed and connected core processor components including the ALU, register file, program counter, instruction memory, and control logic to implement the CPU architecture. Simulated and tested the processor through HDL verification and hardware implementation on the FPGA, debugging datapath and control behavior to ensure correct instruction execution.</p><ul class="tags" aria-label="Technologies"><li>Verilog</li><li>RISC-V</li><li>FPGA</li><li>Vivado</li></ul></div>
+      </article>
+
+      <article class="project">
+        <div class="media project-media"><video controls playsinline preload="none" poster="projects/rubegoldberg-thumbnail.jpg" aria-label="Rube Goldberg machine demonstration"><source src="projects/rubegoldberg-web.mp4" type="video/mp4">Your browser does not support embedded video.</video></div>
+        <div class="project-content"><div class="project-meta"><span>CAL POLY SLO</span><span>Sep 2025 – Dec 2025</span></div><h2>Rube Goldberg Machine Circuit</h2><p>Engineered a Rube Goldberg Machine integrating multiple circuits into a single system. Designed a capacitive piano detecting capacitance changes across copper squares, triggering buzzer notes via Arduino code. Programmed the correct note sequence to activate a strobe light, detected by a light-sensing PCB. Configured a solenoid to launch a metal ball upon light detection down a custom-made track, which rolled into a metal-detecting coil circuit, triggering a frequency change. This change in frequency causes an electromagnet to de-energize, dropping a second metal ball down a track, which is then detected by a motion-sensing Arduino circuit, thus ending the sequence.</p><ul class="tags" aria-label="Technologies"><li>Arduino</li><li>PCB Design</li><li>Sensors</li><li>Circuits</li></ul><div class="project-links"><a href="RGM%20Final%20Project%20PPT.pdf" target="_blank" rel="noopener noreferrer">Project presentation <span aria-hidden="true">↗</span></a></div></div>
+      </article>
+
+      <article class="project">
+        <div class="media project-media"><img src="projects/ultrasonic_sensor_project.jpeg" alt="Arduino ultrasonic sensor project" loading="lazy"></div>
+        <div class="project-content"><div class="project-meta"><span>PERSONAL PROJECT</span><span>Jun 2024 – Jul 2024</span></div><h2>Arduino Ultrasonic Sensor Project</h2><p>Project I did over freshman year summer for fun. Breadboarded an ultrasonic sensor, an LCD with a potentiometer, and a buzzer to be controlled by an Arduino. Wrote C++ code in the Arduino IDE to convert distance from the sensor into inches and display it on the LCD. Set a distance threshold in the code, which if crossed triggers beeping from the buzzer, getting more rapid with proximity. Also have a simple distance vs. time graph that is run on the Arduino serial plotter graph.</p><ul class="tags" aria-label="Technologies"><li>Arduino</li><li>C++</li><li>Ultrasonic Sensor</li><li>LCD</li></ul><div class="project-links"><a href="https://github.com/theomaiorca/Arduino-Ultrasonic-Sensor-Sonar-Project" target="_blank" rel="noopener noreferrer">View on GitHub <span aria-hidden="true">↗</span></a></div></div>
+      </article>
+
+      <article class="project">
+        <div class="media project-media dac-media"><img src="projects/dac-pcb.jpg" alt="Purple 4-bit DAC circuit board from the project report" loading="lazy"></div>
+        <div class="project-content"><div class="project-meta"><span>CAL POLY SLO</span><span>3 PERSON LAB PROJECT</span></div><h2>4-bit Digital-to-Analog Converter (DAC)</h2><p>Designed and simulated a 4-bit DAC using summing op-amps and an R-2R resistor ladder in LTSpice; achieved 16 voltage steps from digital input. Built and tested a 1” x 1” PCB in Autodesk Fusion 360 using SMD components; verified analog output using a binary counter and oscilloscope.</p><ul class="tags" aria-label="Technologies"><li>LTSpice</li><li>PCB Design</li><li>Fusion 360</li><li>Soldering</li></ul><div class="project-links"><a href="projects/EE143_3QS24_FinalProjectReport.pdf" target="_blank" rel="noopener noreferrer">Project report <span aria-hidden="true">↗</span></a></div></div>
+      </article>
+
+      <article class="project">
+        <div class="media project-media"><video controls playsinline preload="none" poster="projects/light-vs-sound-thumbnail.jpg" aria-label="Arduino reaction time test demonstration"><source src="projects/light-vs-sound-rotated.mp4" type="video/mp4">Your browser does not support embedded video.</video></div>
+        <div class="project-content"><div class="project-meta"><span>CAL POLY SLO</span><span>SOLO LAB PROJECT</span></div><h2>Arduino Light and Sound Reaction Time Test</h2><p>Freshman year EE solo lab project. Coded an Arduino program in C to measure and compare reaction times to light and sound stimuli, utilizing hardware interrupts for precise timing. Designed and built the circuit on a breadboard, integrating an LED, buzzer, button, and LCD display to create a functional reaction time testing system.</p><ul class="tags" aria-label="Technologies"><li>Arduino</li><li>C</li><li>Hardware Interrupts</li><li>Breadboard</li></ul><div class="project-links"><a href="https://github.com/theomaiorca/Arduino-Light-Vs-Sound-Reaction-Time-Test" target="_blank" rel="noopener noreferrer">View on GitHub <span aria-hidden="true">↗</span></a></div></div>
+      </article>
+    </section>
+
+    <section class="hobbies" id="hobbies" aria-labelledby="hobbies-title">
+      <div class="wrap">
+        <div class="hobbies-heading"><div><p class="section-label">OUTSIDE OF ENGINEERING</p><h2 id="hobbies-title">Hobbies<span>.</span></h2></div><p>Here's a few things I like doing outside of school...</p></div>
+        <div class="hobbies-grid">
+          <article class="hobby-card"><div class="hobby-image"><img src="assets/images/TheoSpikeball.JPEG" alt="Theo playing spikeball" loading="lazy"></div><h3>Spikeball</h3><p>Lately I've been pretty obsessed with spikeball. I've been playing competitively for Cal Poly over the last few years and have been loving it. Last season, my team took 2nd at college spikeball nationals, and hopefully gold is in our future...</p></article>
+          <article class="hobby-card"><div class="hobby-image"><img src="assets/images/TheoMountainBike.JPEG" alt="Theo mountain biking" loading="lazy"></div><h3>Mountain Biking</h3><p>Living in Boulder for a lot of my life, I took up mountain biking like any good Coloradoan. I coached kids at a summer camp and eventually raced XC for my high school and was a varsity team captain. </p></article>
+          <article class="hobby-card"><div class="hobby-image"><img src="projects/guitar.jpeg" alt="Guitar" loading="lazy"></div><h3>Guitar</h3><p>My limited creative capabilities are taken up by playing guitar. I played in a student band in high school and I still love learning new songs (especially fingerstyle!) and playing with friends.</p></article>
+          <article class="hobby-card"><div class="hobby-image"><img src="projects/rubikscube.jpeg" alt="Rubik's cube" loading="lazy"></div><h3>Rubik's Cube</h3><p>The 3x3 Rubik's cube is another hobby I picked up. I use CFOP and know 2 look OLL and PLL (know what that means?). Right now I'm working on getting my pb sub 20.</p></article>
+            
+          </p></article>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
+  </main>
 
-  <section class="section" id="about">
-    <div class="container">
-      <div class="about-grid">
-        <div class="about-text">
-          <h2 class="section-title">Who I Am</h2>
-          <p>I'm a second year EE major at Cal Poly from Boulder, Colorado. I've always enjoyed tinkering and building things since I was a kid. I like to spend my free time learning and trying new things. I've had a ton of fun at Cal Poly with the learn by doing philosophy getting hands on time during labs. I'm always open to meeting new people and exploring opportunities.</p>
-          <a class="btn btn-outline" href="/hobbies/" style="margin-top:1.5rem; display:inline-flex;">Hobbies →</a>
-        </div>
-        <div class="about-skills">
-          <h3 class="skills-label">Software Skills</h3>
-          <div class="chips chips--software">
-            <span class="chip">C++</span>
-            <span class="chip">Arduino IDE</span>
-            <span class="chip">Python</span>
-            <span class="chip">Assembly</span>
-            <span class="chip">System Verilog</span>
-          </div>
-          <h3 class="skills-label skills-label--top">Digital Applications</h3>
-          <div class="chips chips--digital">
-            <span class="chip">LTSpice</span>
-            <span class="chip">Autodesk Fusion 360</span>
-            <span class="chip">Microsoft Excel</span>
-          </div>
-          <h3 class="skills-label skills-label--top">Hardware Skills</h3>
-          <div class="chips chips--hardware">
-            <span class="chip">Multimeter</span>
-            <span class="chip">SMD Soldering</span>
-            <span class="chip">Oscilloscope</span>
-            <span class="chip">Spectrum Analyzer</span>
-            <span class="chip">Arduino</span>
-          </div>
-          <h3 class="skills-label skills-label--top">Education</h3>
-          <div class="edu-inline">
-            <p class="edu-inline-school">Cal Poly SLO — B.S. Electrical Engineering</p>
-            <p class="edu-inline-detail">Expected May 2028</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <footer class="footer">
-    <div class="container">
-      <p>&copy; 2025 Theo Maiorca &middot; Boulder, CO</p>
-    </div>
-  </footer>
-
-  <script src="script.js"></script>
+  <footer class="site-footer" id="contact"><div class="wrap footer-inner"><div><strong>Theo Maiorca<span>.</span></strong><p>Electrical Engineering · Cal Poly SLO</p></div><div class="footer-links"><a href="Theo-Maiorca-EE-Resume%20.pdf" target="_blank" rel="noopener noreferrer">Resume ↗</a><a href="mailto:theo@maiorca.com">Email ↗</a><a href="https://www.linkedin.com/in/theomaiorca" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://github.com/theomaiorca" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div></footer>
 </body>
 </html>
