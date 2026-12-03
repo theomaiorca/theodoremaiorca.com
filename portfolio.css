@@ -40,3 +40,14 @@ nav{display:flex;gap:40px;align-items:center;font-size:13px;font-weight:600}nav 
 @media(max-width:700px){.projects-heading{display:block}.projects-heading>p{margin-top:16px}}
 .about-photo-mobile{display:none}
 @media(max-width:700px){.about-photo-desktop{display:none}.about-photo-mobile{display:block;margin:0 0 24px}}
+
+/* Gently lift each project or hobby when it is in focus. */
+.project,.hobby-card{position:relative;border-radius:6px;transition:transform 220ms ease,box-shadow 220ms ease,background-color 220ms ease}
+@media(hover:hover){
+  .project:hover,.hobby-card:hover{z-index:1;transform:translateY(-5px);background-color:#fff;box-shadow:0 0 0 14px #fff,0 18px 35px 14px rgba(35,52,41,.12)}
+}
+.project:focus-within,.hobby-card:focus-within{z-index:1;background-color:#fff;box-shadow:0 0 0 14px #fff,0 18px 35px 14px rgba(35,52,41,.12)}
+@media(prefers-reduced-motion:reduce){.project,.hobby-card{transition:none}.project:hover,.hobby-card:hover{transform:none}}
+
+.intro-grid{grid-template-columns:minmax(0,1fr);gap:20px}
+.intro h1{font-size:clamp(1.35rem,7vw,5.25rem);white-space:nowrap}
