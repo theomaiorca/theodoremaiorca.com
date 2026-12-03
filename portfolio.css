@@ -38,3 +38,5 @@ nav{display:flex;gap:40px;align-items:center;font-size:13px;font-weight:600}nav 
 .projects-heading>p{max-width:310px;color:var(--muted);font-size:14px;line-height:1.7;margin:0}
 .dac-media{background:#e4e8e1}
 @media(max-width:700px){.projects-heading{display:block}.projects-heading>p{margin-top:16px}}
+.about-photo-mobile{display:none}
+@media(max-width:700px){.about-photo-desktop{display:none}.about-photo-mobile{display:block;margin:0 0 24px}}
